@@ -117,6 +117,6 @@ The app calls `http://localhost/trackademia/`, set as `BaseUrl` in `Trackademia/
 * Joshua Benneth P. Daguio ([@JoshDaguio](https://github.com/JoshDaguio))
 * Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222))
 * Kristine Angeli B. Basilio ([@tinebasilio](https://github.com/tinebasilio))
-* Jerico M. Daag
+* Jerico M. Daag ([@jericodaag](https://github.com/jericodaag))
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
